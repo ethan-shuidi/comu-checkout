@@ -1,0 +1,21 @@
+{
+  "title": "Comuが選ばれる理由",
+  "benefits": {
+    "shipping": {
+      "title": "迅速・無料配送",
+      "description": "すべてのComuのご注文に、無料の速達配送をお届けします。"
+    },
+    "secureCheckout": {
+      "title": "安全なチェックアウト",
+      "description": "すべての取引は暗号化された決済で保護されています。"
+    },
+    "warranty": {
+      "title": "12ヶ月保証",
+      "description": "すべてのComuハードウェアに12ヶ月間の保証が付いています。"
+    },
+    "returns": {
+      "title": "30日間無料返品",
+      "description": "Comuデバイスを30日間、安心してお試しいただけます。"
+    }
+  }
+}

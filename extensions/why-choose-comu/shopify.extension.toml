@@ -1,0 +1,115 @@
+# Learn more about configuring your checkout UI extension:
+# https://shopify.dev/docs/api/checkout-ui-extensions/latest/configuration
+
+# The version of APIs your extension will receive. Learn more:
+# https://shopify.dev/docs/api/usage/versioning
+api_version = "2026-07"
+
+[[extensions]]
+name = "Why Choose Comu"
+handle = "why-choose-comu"
+type = "ui_extension"
+uid = "942b63e7-c1a1-c9d1-48dd-15400dcc59fdc745a6a6"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+
+[extensions.settings]
+
+[[extensions.settings.fields]]
+key = "title"
+type = "single_line_text_field"
+name = "Section Title"
+
+[[extensions.settings.fields]]
+key = "benefit_1_image"
+type = "single_line_text_field"
+name = "Benefit 1 Image URL"
+
+[[extensions.settings.fields]]
+key = "benefit_1_icon"
+type = "single_line_text_field"
+name = "Benefit 1 Icon (fallback)"
+  [[extensions.settings.fields.validations]]
+  name = "choices"
+  value = '["truck","lock","check-circle","return"]'
+
+[[extensions.settings.fields]]
+key = "benefit_1_title"
+type = "single_line_text_field"
+name = "Benefit 1 Title"
+
+[[extensions.settings.fields]]
+key = "benefit_1_description"
+type = "single_line_text_field"
+name = "Benefit 1 Description"
+
+[[extensions.settings.fields]]
+key = "benefit_2_image"
+type = "single_line_text_field"
+name = "Benefit 2 Image URL"
+
+[[extensions.settings.fields]]
+key = "benefit_2_icon"
+type = "single_line_text_field"
+name = "Benefit 2 Icon (fallback)"
+  [[extensions.settings.fields.validations]]
+  name = "choices"
+  value = '["truck","lock","check-circle","return"]'
+
+[[extensions.settings.fields]]
+key = "benefit_2_title"
+type = "single_line_text_field"
+name = "Benefit 2 Title"
+
+[[extensions.settings.fields]]
+key = "benefit_2_description"
+type = "single_line_text_field"
+name = "Benefit 2 Description"
+
+[[extensions.settings.fields]]
+key = "benefit_3_image"
+type = "single_line_text_field"
+name = "Benefit 3 Image URL"
+
+[[extensions.settings.fields]]
+key = "benefit_3_icon"
+type = "single_line_text_field"
+name = "Benefit 3 Icon (fallback)"
+  [[extensions.settings.fields.validations]]
+  name = "choices"
+  value = '["truck","lock","check-circle","return"]'
+
+[[extensions.settings.fields]]
+key = "benefit_3_title"
+type = "single_line_text_field"
+name = "Benefit 3 Title"
+
+[[extensions.settings.fields]]
+key = "benefit_3_description"
+type = "single_line_text_field"
+name = "Benefit 3 Description"
+
+[[extensions.settings.fields]]
+key = "benefit_4_image"
+type = "single_line_text_field"
+name = "Benefit 4 Image URL"
+
+[[extensions.settings.fields]]
+key = "benefit_4_icon"
+type = "single_line_text_field"
+name = "Benefit 4 Icon (fallback)"
+  [[extensions.settings.fields.validations]]
+  name = "choices"
+  value = '["truck","lock","check-circle","return"]'
+
+[[extensions.settings.fields]]
+key = "benefit_4_title"
+type = "single_line_text_field"
+name = "Benefit 4 Title"
+
+[[extensions.settings.fields]]
+key = "benefit_4_description"
+type = "single_line_text_field"
+name = "Benefit 4 Description"

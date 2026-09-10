@@ -1,0 +1,21 @@
+{
+  "title": "Why Choose Comu",
+  "benefits": {
+    "shipping": {
+      "title": "Fast & Free Shipping",
+      "description": "Enjoy complimentary express delivery on every Comu order."
+    },
+    "secureCheckout": {
+      "title": "Secure Checkout",
+      "description": "All transactions are protected with encrypted payments."
+    },
+    "warranty": {
+      "title": "12-Month Warranty",
+      "description": "Every Comu hardware product includes one year of coverage."
+    },
+    "returns": {
+      "title": "Free 30-Day Return",
+      "description": "Try your Comu device with complete confidence for 30 days."
+    }
+  }
+}

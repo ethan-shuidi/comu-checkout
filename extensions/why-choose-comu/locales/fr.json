@@ -1,0 +1,21 @@
+{
+  "title": "Pourquoi choisir Comu",
+  "benefits": {
+    "shipping": {
+      "title": "Livraison rapide et gratuite",
+      "description": "Profitez d'une livraison express offerte pour chaque commande Comu."
+    },
+    "secureCheckout": {
+      "title": "Paiement sécurisé",
+      "description": "Toutes les transactions sont protégées par des paiements chiffrés."
+    },
+    "warranty": {
+      "title": "Garantie de 12 mois",
+      "description": "Chaque produit matériel Comu comprend un an de couverture."
+    },
+    "returns": {
+      "title": "Retour gratuit de 30 jours",
+      "description": "Essayez votre appareil Comu en toute confiance pendant 30 jours."
+    }
+  }
+}
