@@ -28,14 +28,6 @@ type = "single_line_text_field"
 name = "Benefit 1 Image URL"
 
 [[extensions.settings.fields]]
-key = "benefit_1_icon"
-type = "single_line_text_field"
-name = "Benefit 1 Icon (fallback)"
-  [[extensions.settings.fields.validations]]
-  name = "choices"
-  value = '["truck","lock","check-circle","return"]'
-
-[[extensions.settings.fields]]
 key = "benefit_1_title"
 type = "single_line_text_field"
 name = "Benefit 1 Title"
@@ -49,14 +41,6 @@ name = "Benefit 1 Description"
 key = "benefit_2_image"
 type = "single_line_text_field"
 name = "Benefit 2 Image URL"
-
-[[extensions.settings.fields]]
-key = "benefit_2_icon"
-type = "single_line_text_field"
-name = "Benefit 2 Icon (fallback)"
-  [[extensions.settings.fields.validations]]
-  name = "choices"
-  value = '["truck","lock","check-circle","return"]'
 
 [[extensions.settings.fields]]
 key = "benefit_2_title"
@@ -74,14 +58,6 @@ type = "single_line_text_field"
 name = "Benefit 3 Image URL"
 
 [[extensions.settings.fields]]
-key = "benefit_3_icon"
-type = "single_line_text_field"
-name = "Benefit 3 Icon (fallback)"
-  [[extensions.settings.fields.validations]]
-  name = "choices"
-  value = '["truck","lock","check-circle","return"]'
-
-[[extensions.settings.fields]]
 key = "benefit_3_title"
 type = "single_line_text_field"
 name = "Benefit 3 Title"
@@ -97,14 +73,6 @@ type = "single_line_text_field"
 name = "Benefit 4 Image URL"
 
 [[extensions.settings.fields]]
-key = "benefit_4_icon"
-type = "single_line_text_field"
-name = "Benefit 4 Icon (fallback)"
-  [[extensions.settings.fields.validations]]
-  name = "choices"
-  value = '["truck","lock","check-circle","return"]'
-
-[[extensions.settings.fields]]
 key = "benefit_4_title"
 type = "single_line_text_field"
 name = "Benefit 4 Title"
@@ -113,3 +81,33 @@ name = "Benefit 4 Title"
 key = "benefit_4_description"
 type = "single_line_text_field"
 name = "Benefit 4 Description"
+
+[[extensions.settings.fields]]
+key = "benefit_5_image"
+type = "single_line_text_field"
+name = "Benefit 5 Image URL"
+
+[[extensions.settings.fields]]
+key = "benefit_5_title"
+type = "single_line_text_field"
+name = "Benefit 5 Title"
+
+[[extensions.settings.fields]]
+key = "benefit_5_description"
+type = "single_line_text_field"
+name = "Benefit 5 Description"
+
+[[extensions.settings.fields]]
+key = "benefit_6_image"
+type = "single_line_text_field"
+name = "Benefit 6 Image URL"
+
+[[extensions.settings.fields]]
+key = "benefit_6_title"
+type = "single_line_text_field"
+name = "Benefit 6 Title"
+
+[[extensions.settings.fields]]
+key = "benefit_6_description"
+type = "single_line_text_field"
+name = "Benefit 6 Description"
