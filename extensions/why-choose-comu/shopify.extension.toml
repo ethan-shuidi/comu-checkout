@@ -18,6 +18,12 @@ target = "purchase.checkout.block.render"
 [extensions.settings]
 
 [[extensions.settings.fields]]
+key = "localized_copy"
+type = "boolean"
+name = "Enable localized copy (Europe only)"
+description = "Use locales/*.json for translated copy. Leave off for US/JP. When on, the text fields below are ignored."
+
+[[extensions.settings.fields]]
 key = "title"
 type = "single_line_text_field"
 name = "Section Title"

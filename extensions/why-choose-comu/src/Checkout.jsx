@@ -1,4 +1,7 @@
-import { useSettings } from "@shopify/ui-extensions/checkout/preact";
+import {
+  useSettings,
+  useTranslate,
+} from "@shopify/ui-extensions/checkout/preact";
 import "@shopify/ui-extensions/preact";
 import { render } from "preact";
 
@@ -24,16 +27,46 @@ export default async () => {
   render(<Extension />, document.body);
 };
 
+function asString(value, fallback = "") {
+  return typeof value === "string" && value ? value : fallback;
+}
+
 function Extension() {
   const settings = useSettings();
-  const sectionTitle = settings.title || "Why Choose Comu";
+  const translate = useTranslate();
+
+  // US/JP keep the legacy settings/defaults path until the merchant opts in.
+  const localized = settings.localized_copy === true;
+
+  const sectionTitle = localized
+    ? translate("title")
+    : asString(settings.title, "Why Choose Comu");
 
   const benefits = [1, 2, 3, 4, 5, 6]
-    .map((i) => ({
-      image: settings[`benefit_${i}_image`] || DEFAULT_SVGS[i - 1],
-      title: settings[`benefit_${i}_title`] || DEFAULTS[i - 1].title,
-      description: settings[`benefit_${i}_description`] || DEFAULTS[i - 1].description,
-    }))
+    .map((i) => {
+      const image = asString(
+        settings[`benefit_${i}_image`],
+        DEFAULT_SVGS[i - 1],
+      );
+
+      return localized
+        ? {
+            image,
+            title: translate(`benefit${i}Title`),
+            description: translate(`benefit${i}Description`),
+          }
+        : {
+            image,
+            title: asString(
+              settings[`benefit_${i}_title`],
+              DEFAULTS[i - 1].title,
+            ),
+            description: asString(
+              settings[`benefit_${i}_description`],
+              DEFAULTS[i - 1].description,
+            ),
+          };
+    })
     .filter((b) => b.title);
 
   return (
