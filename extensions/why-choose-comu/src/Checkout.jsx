@@ -17,7 +17,7 @@ const DEFAULT_SVGS = [
 const DEFAULTS = [
   { title: "Fast & Free Shipping", description: "Enjoy complimentary express delivery on every Comu order." },
   { title: "Secure Checkout", description: "All transactions are protected with encrypted payments." },
-  { title: "12-Month Warranty", description: "Every Comu hardware product includes one year of coverage." },
+  { title: "24-Month Warranty", description: "Every Comu hardware product includes two years of coverage." },
   { title: "Free 30-Day Return", description: "Try your Comu device with complete confidence for 30 days." },
   { title: "", description: "" },
   { title: "", description: "" },
